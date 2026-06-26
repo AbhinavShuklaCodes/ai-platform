@@ -1,0 +1,647 @@
+/*======================================
+        GOOGLE FONT
+======================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:#07161D;
+
+    overflow:hidden;
+
+    color:white;
+
+}
+
+/*======================================
+        BACKGROUND
+======================================*/
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+.circle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(80px);
+
+    animation:float 12s ease-in-out infinite;
+
+}
+
+.c1{
+
+    width:350px;
+
+    height:350px;
+
+    background:#FFC80140;
+
+    top:-80px;
+
+    left:-80px;
+
+}
+
+.c2{
+
+    width:280px;
+
+    height:280px;
+
+    background:#00E5FF30;
+
+    right:-60px;
+
+    top:35%;
+
+}
+
+.c3{
+
+    width:320px;
+
+    height:320px;
+
+    background:#FF4D6D25;
+
+    bottom:-100px;
+
+    left:40%;
+
+}
+
+/*======================================
+        LOGIN
+======================================*/
+
+.login-container{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+.login-card{
+
+    width:460px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:28px;
+
+    padding:45px;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.35);
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:35px;
+
+}
+
+.logo-box{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:18px;
+
+    background:#FFC801;
+
+    color:#000;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:22px;
+
+    font-weight:800;
+
+}
+
+.logo h2{
+
+    font-size:28px;
+
+}
+
+.login-card h1{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.login-card p{
+
+    color:#C8D5D8;
+
+    margin-bottom:35px;
+
+    line-height:1.8;
+
+}
+
+/*======================================
+        INPUTS
+======================================*/
+
+.input-box{
+
+    position:relative;
+
+    margin-bottom:22px;
+
+}
+
+.input-box i:first-child{
+
+    position:absolute;
+
+    left:18px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    color:#FFC801;
+
+    font-size:20px;
+
+}
+
+.input-box input{
+
+    width:100%;
+
+    padding:18px 55px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    background:#173845;
+
+    color:white;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.input-box input:focus{
+
+    border:1px solid #FFC801;
+
+}
+
+.togglePassword{
+
+    position:absolute;
+
+    right:20px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    cursor:pointer;
+
+    color:#bbb;
+
+}
+
+.remember{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin:20px 0 35px;
+
+    font-size:14px;
+
+}
+
+.remember a{
+
+    color:#FFC801;
+
+    text-decoration:none;
+
+}
+
+/*======================================
+        FLOAT
+======================================*/
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-35px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+/*======================================
+        BUTTON
+======================================*/
+
+button{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#FFC801;
+
+    color:#000;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 35px rgba(255,200,1,.35);
+
+}
+
+/*======================================
+        DIVIDER
+======================================*/
+
+.divider{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin:35px 0;
+
+    color:#AFC2C8;
+
+    position:relative;
+
+}
+
+.divider::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    width:40%;
+
+    height:1px;
+
+    background:#33525E;
+
+}
+
+.divider::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:0;
+
+    width:40%;
+
+    height:1px;
+
+    background:#33525E;
+
+}
+
+/*======================================
+        LINKS
+======================================*/
+
+.signup{
+
+    display:block;
+
+    text-align:center;
+
+    background:#173845;
+
+    color:#fff;
+
+    padding:16px;
+
+    border-radius:15px;
+
+    text-decoration:none;
+
+    transition:.35s;
+
+}
+
+.signup:hover{
+
+    background:#204756;
+
+}
+
+.back{
+
+    display:block;
+
+    text-align:center;
+
+    margin-top:25px;
+
+    color:#FFC801;
+
+    text-decoration:none;
+
+}
+
+.back:hover{
+
+    text-decoration:underline;
+
+}
+
+
+
+.login-card{
+
+    animation:popup .7s ease;
+
+}
+
+@keyframes popup{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px) scale(.95);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0) scale(1);
+
+    }
+
+}
+
+
+
+.input-box input:hover{
+
+    background:#1D4554;
+
+}
+
+.input-box input::placeholder{
+
+    color:#AFC2C8;
+
+}
+
+.logo-box{
+
+    transition:.35s;
+
+}
+
+.logo-box:hover{
+
+    transform:rotate(12deg) scale(1.08);
+
+}
+
+
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#FFC801;
+
+    border-radius:10px;
+
+}
+
+
+@media(max-width:768px){
+
+.login-card{
+
+    width:100%;
+
+    padding:35px 28px;
+
+}
+
+.login-card h1{
+
+    font-size:34px;
+
+}
+
+.logo h2{
+
+    font-size:24px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.login-container{
+
+    padding:18px;
+
+}
+
+.login-card{
+
+    padding:28px 20px;
+
+    border-radius:22px;
+
+}
+
+.login-card h1{
+
+    font-size:28px;
+
+}
+
+.login-card p{
+
+    font-size:14px;
+
+}
+
+.logo-box{
+
+    width:48px;
+
+    height:48px;
+
+    font-size:18px;
+
+}
+
+.logo h2{
+
+    font-size:20px;
+
+}
+
+.input-box input{
+
+    padding:16px 50px;
+
+    font-size:15px;
+
+}
+
+button{
+
+    padding:16px;
+
+    font-size:16px;
+
+}
+
+.remember{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:12px;
+
+}
+
+}
+
+
+
+button:active{
+
+    transform:scale(.98);
+
+}
+
+.signup:active{
+
+    transform:scale(.98);
+
+}
+
+.back{
+
+    transition:.3s;
+
+}
+
+.back:hover{
+
+    letter-spacing:.5px;
+
+}
+
+.login-card:hover{
+
+    box-shadow:0 35px 80px rgba(0,0,0,.45);
+
+}
