@@ -211,21 +211,17 @@ demo.addEventListener("click",()=>{
 });
 
 
-const login=document.querySelector(".login-btn");
+const login = document.querySelector(".login-btn");
 
-login.addEventListener("click",()=>{
+if (login) {
 
-    toast.innerHTML="🔐 Login Module Coming Soon";
+    login.addEventListener("click", () => {
 
-    toast.classList.add("show");
+        window.location.href = "login.html";
 
-    setTimeout(()=>{
+    });
 
-        toast.classList.remove("show");
-
-    },2500);
-
-});
+}
 
 
 window.addEventListener("scroll",()=>{
